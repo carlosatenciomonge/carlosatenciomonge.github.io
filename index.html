@@ -2,33 +2,90 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Ingeniería Estructural | Carlos Atencio Monge</title>
+    <title>Ingeniería Estructural - Latemo Ingeniería</title>
     <style>
-        body { font-family: Arial; max-width: 900px; margin: auto; line-height: 1.6; }
-        h1 { color: #003366; }
-        h2 { color: #005599; }
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; color: #333; }
+        header { background: #004080; color: white; padding: 30px 20px; text-align: center; }
+        header h1 { margin: 0; font-size: 2.2em; }
+        header p { margin-top: 10px; font-size: 1.2em; }
+        .section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+        h2 { color: #004080; margin-bottom: 20px; }
+        .services, .projects { display: flex; flex-wrap: wrap; gap: 20px; }
+        .card { flex: 1; min-width: 250px; border: 1px solid #ccc; padding: 20px; border-radius: 8px; }
+        .card h3 { margin-top: 0; color: #004080; }
+        footer { background: #00264d; color: white; padding: 20px; text-align: center; }
+        .contact-info { margin-top: 10px; }
+        .contact-info a { color: #fff; text-decoration: none; font-weight: bold; }
     </style>
 </head>
 <body>
 
-<h1>Ingeniería Estructural – Carlos Atencio Monge</h1>
-<p>Servicios profesionales en ingeniería civil y estructuras.</p>
+<!-- Portada -->
+<header>
+    <h1>Latemo Ingeniería</h1>
+    <p>Soluciones profesionales en ingeniería civil, cálculo estructural y habilitaciones urbanas</p>
+</header>
 
-<h2>Servicios</h2>
-<ul>
-    <li>Diseño estructural de edificaciones</li>
-    <li>Análisis sísmico y modelamiento estructural</li>
-    <li>Evaluación y Reforzamiento estructural</li>
-    <li>Supervisión y revisión de proyectos</li>
-    <li>Asesoría técnica especializada</li>
-</ul>
+<!-- Servicios -->
+<section class="section">
+    <h2>Servicios Principales</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Diseño y Cálculo Estructural</h3>
+            <p>Análisis estructural, dimensionamiento de elementos y verificación según normas vigentes (E030, ACI 318, etc.).</p>
+        </div>
+        <div class="card">
+            <h3>Obras Civiles</h3>
+            <p>Coordinación técnica de obras, supervisión de ejecución y aseguramiento de calidad en proyectos civiles.</p>
+        </div>
+        <div class="card">
+            <h3>Habilitaciones Urbanas</h3>
+            <p>Gestión técnica de habilitaciones urbanas, levantamientos, subdivisiones y cumplimiento de normativas municipales.</p>
+        </div>
+    </div>
+</section>
 
-<h2>Sobre mí</h2>
-<p>Ingeniero Civil, Msc(c) Maestría en Ingenieria civil con mención en estructuras (UNI), especializado en análisis y diseño sismorresistente.</p>
+<!-- Sobre mí -->
+<section class="section" style="background: #f9f9f9;">
+    <h2>Sobre Latemo Ingeniería</h2>
+    <p>Somos un equipo técnico liderado por un Ingeniero Civil con enfoque en estructuras y modelamiento sísmico. Utilizamos herramientas avanzadas como ETABS, SAP2000 y OpenSeesPy para brindar soluciones seguras y eficientes.</p>
+    <p>Nuestro enfoque profesional incluye el cumplimiento de normas nacionales e internacionales, asegurando la calidad técnica en cada proyecto.</p>
+</section>
 
-<h2>Contacto</h2>
-<p>Email: carlos17.atencio18@gmail.com</p>
-<p>WhatsApp: +51 980173393 / +51 939843625</p>
+<!-- Proyectos / Experiencia -->
+<section class="section">
+    <h2>Proyectos y Experiencia</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Proyecto Estructural Tipo A</h3>
+            <p>Análisis y diseño para edificio residencial, con modelamiento dinámico y verificación sísmica completa.</p>
+        </div>
+        <div class="card">
+            <h3>Habilitación Urbana Sector B</h3>
+            <p>Gestión técnica y levantamientos para habilitación urbana, incluyendo planos y cumplimiento normativo.</p>
+        </div>
+        <div class="card">
+            <h3>Supervisión Técnica C</h3>
+            <p>Supervisión técnica de obra civil con control de calidad y cumplimiento de especificaciones.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contacto -->
+<section class="section" style="background: #f9f9f9;">
+    <h2>Contacto</h2>
+    <p>Estamos disponibles para consultas técnicas, cotizaciones y asesorías.</p>
+    <div class="contact-info">
+        <p>WhatsApp: <a href="https://wa.me/519XXXXXXXXX">+51 XXXXXXXX</a></p>
+        <p>Email: <a href="mailto:tucorreo@gmail.com">tucorreo@gmail.com</a></p>
+        <p>Sitio web: <a href="https://carlosatenciomonge.github.io">carlosatenciomonge.github.io</a></p>
+    </div>
+</section>
+
+<!-- Pie de página -->
+<footer>
+    <p>&copy; 2026 Latemo Ingeniería. Todos los derechos reservados.</p>
+</footer>
 
 </body>
 </html>
