@@ -44,6 +44,33 @@
     margin-top: 10px;
     font-size: 1.2em;
 }
+.servicios-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.servicio {
+    width: 260px;
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+.servicio img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.servicio h3 {
+    margin: 10px 0 5px 0;
+    color: #003366;
+}
     </style>
 </head>
 <body>
@@ -56,21 +83,28 @@
 </section>
 
 <!-- Servicios -->
-<section class="section">
+<section id="servicios">
     <h2>Nuestros Servicios</h2>
-    <div class="services">
-        <div class="card">
+    <div class="servicios-container">
+
+        <div class="servicio">
+            <img src="img/diseno-estructural.png" alt="Diseño estructural">
             <h3>Diseño y Cálculo Estructural</h3>
-            <p>Análisis y cálculo estructural, modelamiento estructural dimensionamiento de elementos y verificación según normas vigentes (E030, ACI 318, etc.).</p>
+            <p>Diseño sismorresistente y verificación estructural según normativa vigente.</p>
         </div>
-        <div class="card">
+
+        <div class="servicio">
+            <img src="img/obras-civiles.png" alt="Obras civiles">
             <h3>Obras Civiles</h3>
-            <p>Coordinación técnica de obras, supervisión de ejecución y aseguramiento de calidad en proyectos civiles.</p>
+            <p>Ejecución y supervisión de obras civiles con control técnico y calidad.</p>
         </div>
-        <div class="card">
+
+        <div class="servicio">
+            <img src="img/habilitaciones-urbanas.png" alt="Habilitaciones urbanas">
             <h3>Habilitaciones Urbanas</h3>
-            <p>Gestión técnica de habilitaciones urbanas, licencias de edificaciones, levantamientos, subdivisiones en cumplimiento con las normativas municipales.</p>
+            <p>Desarrollo de proyectos urbanos y regularización de predios.</p>
         </div>
+
     </div>
 </section>
 
