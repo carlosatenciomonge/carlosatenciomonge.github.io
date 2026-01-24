@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Ingeniería Estructural - Latemo Ingeniería</title>
+    <title>Latemo Ingeniería</title>
     <style>
         body { font-family: Arial, sans-serif; margin: 0; padding: 0; color: #333; }
         header { background: #004080; color: white; padding: 30px 20px; text-align: center; }
@@ -16,14 +16,41 @@
         footer { background: #00264d; color: white; padding: 20px; text-align: center; }
         .contact-info { margin-top: 10px; }
         .contact-info a { color: #fff; text-decoration: none; font-weight: bold; }
+        .hero {
+    background: url('portada.png') center/cover no-repeat;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.overlay h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.overlay p {
+    font-size: 1.4em;
+}
+
     </style>
 </head>
 <body>
 
 <!-- Portada -->
-<header>
-    <h1>Latemo Ingeniería</h1>
-    <p>Soluciones profesionales en ingeniería civil, cálculo estructural y habilitaciones urbanas</p>
+<header class="hero">
+    <div class="overlay">
+        <h1>Latemo Ingeniería</h1>
+        <p>Soluciones profesionales en ingeniería civil, cálculo estructural y habilitaciones urbanas</p>
+    </div>
 </header>
 
 <!-- Servicios -->
@@ -76,7 +103,7 @@
     <h2>Contacto</h2>
     <p>Estamos disponibles para consultas técnicas, cotizaciones y asesorías.</p>
     <div class="contact-info">
-        <p>WhatsApp: <a href="https://wa.me/519XXXXXXXXX">+51 XXXXXXXX</a></p>
+        <p>WhatsApp: <a href="https://wa.me/519XXXXXXXXX">+51 980173393</a></p>
         <p>Email: <a href="mailto:tucorreo@gmail.com">latemo.ingenireria@gmail.com</a></p>
         <p>Sitio web: <a href="https://carlosatenciomonge.github.io">carlosatenciomonge.github.io</a></p>
     </div>
